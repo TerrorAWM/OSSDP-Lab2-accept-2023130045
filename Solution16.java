@@ -42,3 +42,6 @@ class Solution16 {
         return ret.toString();
     }
 }
+
+//This is a note added by salfranio 2023111471.
+//This code has been modified to be very concise and maintain its correctness.
